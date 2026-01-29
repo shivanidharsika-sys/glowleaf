@@ -1,0 +1,22 @@
+# GitHub Setup Commands for glowleaf project
+
+# 1. Initialize git repository
+git init
+
+# 2. Add all files
+git add .
+
+# 3. Make first commit
+git commit -m "Initial commit - Glowleaf Skin Care React App"
+
+# 4. Add remote repository
+git remote add origin https://github.com/shivanidharsika-sys/glowleaf.git
+
+# 5. Set main branch
+git branch -M main
+
+# 6. Push to GitHub
+git push -u origin main
+
+# Note: You'll need to authenticate with GitHub when prompted
+# Use your GitHub username and personal access token or SSH key
